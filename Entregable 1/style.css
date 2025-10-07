@@ -1,0 +1,51 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1{
+    font-size: 40px;
+    text-align: center;
+}
+
+h2{
+    text-align: left;
+}
+
+header{
+    background-color: aqua;
+}
+footer{
+    background-color: aqua;
+    text-align: center;
+    color: aliceblue;
+}
+
+img{
+    align-items: center;
+    width: 200px;
+    margin: 0 auto;
+    display: block;
+}
+
+table, tr, td, th {
+    border: 3px solid black;
+    border-collapse: collapse;
+    align-items: center;
+    text-align: center;
+    width: 700px;
+    height: 10px;
+    background-color: beige;
+}
+form{
+    background-color: beige;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 40px;
+    border: 1px solid;
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 600px;
+}
+form label{
+    display:block;
+}
